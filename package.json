@@ -1,0 +1,15 @@
+{
+    "name": "plate",
+    "module": "src/cli.ts",
+    "type": "module",
+    "private": true,
+    "devDependencies": {
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    },
+    "dependencies": {
+        "bun-types": "^1.3.12"
+    }
+}
